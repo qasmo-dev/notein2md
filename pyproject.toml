@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notein2md"
+version = "0.1.0"
+description = "Turn Notein handwriting-app archives into annotated PDFs and Markdown notes, in batch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "QASMO" }]
+keywords = ["notein", "handwriting", "markdown", "obsidian", "study"]
+dependencies = ["PyMuPDF>=1.24.10"]
+
+[project.scripts]
+notein2md = "notein2md:main"
+
+[tool.setuptools]
+py-modules = ["notein2md"]
