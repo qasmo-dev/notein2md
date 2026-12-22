@@ -1,8 +1,12 @@
 # notein2md
 
+[![test](https://github.com/qasmo-dev/notein2md/actions/workflows/test.yml/badge.svg)](https://github.com/qasmo-dev/notein2md/actions/workflows/test.yml)
+
 Turn Notein (an Android note-taking app) handwriting archives into files you can study from anywhere: a PDF with your ink drawn on the original pages, and a Markdown file with your highlights, comments and text boxes grouped by page.
 
 I am a medical student. I annotate lectures on a tablet and review in Obsidian on a PC, so I needed a whole synced folder converted at once, not one export at a time.
+
+![A lecture page before annotation, the PDF with ink on it, and the Markdown notes](docs/example.png)
 
 ## Install
 
@@ -40,6 +44,7 @@ Everything runs on your computer. The tool makes no network requests and sends n
 
 - Handwriting is drawn, not recognised: there is no OCR.
 - Strokes use one width each. Pressure and calligraphy effects are not reproduced.
+- Only pen and highlighter strokes are drawn on the PDF. Selected-text highlights, comments and text boxes appear only in the Markdown.
 - Images and audio added inside Notein are not exported.
 - The archive format is undocumented and was worked out from the author's own notes, so a Notein update can break this. Please open an issue if it does, without attaching private notes.
 
